@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Git og GitHub cheat sheet</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page">
+    
+    <header>
+        <h1>Git og GitHub – cheat sheet</h1>
+        <p>En enkel huskeliste for hvordan jeg jobber med Git og GitHub.</p>
+    </header>
+
+    <!-- Det viktigste -->
+    <section class="important">
+        <h2>Det viktigste å huske</h2>
+        <p><b>pull → jobb → commit → push</b></p>
+    </section>
+
+    <!-- Arbeidsflyt -->
+    <section>
+        <h2>Vanlig arbeidsflyt</h2>
+
+        <div class="steps">
+            <div class="box">
+                <h3>1. Før jeg starter</h3>
+                <code>git status</code>
+                <code>git pull</code>
+                <p>Jeg sjekker at alt er riktig og henter nye endringer.</p>
+            </div>
+
+            <div class="box">
+                <h3>2. Jobbe med filene</h3>
+                <code>git status</code>
+                <code>git diff</code>
+                <p>Jeg jobber i VS Code og kan sjekke hva jeg har endret.</p>
+            </div>
+
+            <div class="box">
+                <h3>3. Lagre arbeidet</h3>
+                <code>git add .</code>
+                <code>git commit -m "Endret nettsiden"</code>
+                <p>Jeg legger til endringene og lager en commit.</p>
+            </div>
+
+            <div class="box">
+                <h3>4. Sende til GitHub</h3>
+                <code>git push</code>
+                <code>git status</code>
+                <p>Til slutt pusher jeg og sjekker at alt er ferdig.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kommandoer -->
+    <section>
+        <h2>Nyttige kommandoer</h2>
+        <table>
+            <tr>
+                <th>Kommando</th>
+                <th>Hva den gjør</th>
+            </tr>
+            <tr>
+                <td><code>git clone &lt;url&gt;</code></td>
+                <td>Laster ned et repository fra GitHub</td>
+            </tr>
+            <tr>
+                <td><code>git branch</code></td>
+                <td>Viser branches</td>
+            </tr>
+            <tr>
+                <td><code>git switch -c navn</code></td>
+                <td>Lager en ny branch</td>
+            </tr>
+            <tr>
+                <td><code>git remote -v</code></td>
+                <td>Viser hvilket GitHub-repository prosjektet bruker</td>
+            </tr>
+            <tr>
+                <td><code>git log --oneline</code></td>
+                <td>Viser en kort commit-historikk</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- Tips -->
+    <section class="tips">
+        <h2>Små tips</h2>
+        <ul>
+            <li>Ikke bruk <code>git init</code> etter <code>git clone</code>.</li>
+            <li>Skriv commit-meldinger som forklarer hva du gjorde.</li>
+            <li>Ikke legg passord eller API-nøkler på GitHub.</li>
+            <li>Hvis noe går galt, start med <code>git status</code>.</li>
+        </ul>
+    </section>
+</div>
+
+</body>
+</html>

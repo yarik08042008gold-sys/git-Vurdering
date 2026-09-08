@@ -1,0 +1,148 @@
+/* Grunnleggende styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #dfe3e6;
+    font-family: Arial, sans-serif;
+    color: #222;
+}
+
+/* Hovedsiden */
+.page {
+    width: 800px;
+    margin: 25px auto;
+    background: white;
+    padding: 30px 35px;
+    border: 1px solid #bbb;
+}
+
+/* Tittel og header */
+header {
+    border-bottom: 3px solid #333;
+    padding-bottom: 10px;
+    margin-bottom: 18px;
+}
+
+h1 {
+    margin: 0 0 7px;
+    font-size: 31px;
+}
+
+header p {
+    margin: 0;
+    color: #555;
+}
+
+h2 {
+    font-size: 20px;
+    margin-top: 22px;
+    margin-bottom: 10px;
+}
+
+/* Viktig informasjon */
+.important {
+    background: #e8f0fe;
+    border-left: 5px solid #4b6fa8;
+    padding: 10px 15px;
+    margin-bottom: 18px;
+}
+
+.important h2 {
+    margin: 0 0 6px;
+}
+
+.important p {
+    margin: 0;
+    font-size: 18px;
+}
+
+/* Bokser med arbeidsflyt */
+.steps {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.box {
+    border: 1px solid #aaa;
+    padding: 13px;
+    background: #fafafa;
+}
+
+.box h3 {
+    margin: 0 0 8px;
+    font-size: 16px;
+}
+
+.box p {
+    font-size: 13px;
+    line-height: 1.4;
+    margin-bottom: 0;
+}
+
+/* Styling for Git-kommandoer */
+code {
+    font-family: Consolas, monospace;
+}
+
+.box code {
+    display: block;
+    background: #2e2e2e;
+    color: white;
+    padding: 6px 8px;
+    margin: 5px 0;
+    font-size: 13px;
+}
+
+/* Tabell med kommandoer */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+th, td {
+    border: 1px solid #aaa;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background: #eeeeee;
+}
+
+/* Tips nederst på siden */
+.tips {
+    background: #fff6d8;
+    padding: 10px 15px;
+    margin-top: 20px;
+}
+
+.tips h2 {
+    margin-top: 0;
+}
+
+.tips ul {
+    margin-bottom: 5px;
+    padding-left: 20px;
+}
+
+.tips li {
+    margin: 5px 0;
+    font-size: 13px;
+}
+
+/* Tilpasser siden til mindre skjermer */
+@media (max-width: 850px) {
+    .page {
+        width: 95%;
+        padding: 20px;
+    }
+
+    .steps {
+        grid-template-columns: 1fr;
+    }
+}
